@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+	<title>Panels OPDS Feed</title>
+	<entry>
+		<title>The Ultimates (2024-) #14</title>
+		<id>urn:uuid:theultimates(2024-)#14</id>
+		<link href="https://859425d1ae02bca786b8419a0c4bb154.r2.cloudflarestorage.com/The%20Ultimates%20(2024-)/The%20Ultimates%20(2024-)%20%2314.cbz" rel="http://opds-spec.org/acquisition" type="application/x-cbz"/>
+		<updated>2025-08-02T18:45:56.647758Z</updated>
+	</entry>
+</feed>
